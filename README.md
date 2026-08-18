@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Computer Science student at NFC-IET Multan. I build ML systems that sit at the intersection of financial risk and market intelligence.<br><br>I've shipped a live credit risk engine processing 250,000+ records using Random Forest and SQLite, and I'm actively building a geopolitical-equity signal architecture using FinBERT and Bi-LSTM to generate alpha from macroeconomic events.<br> <br>Outside of projects, I founded SKYRA Global, serve as Campus Ambassador at AIESEC and NIC Lahore, volunteer with Sahara Pakistan on logistics, and contribute to Alkhidmat Foundation Pakistan as a Student Volunteer.
 
 
